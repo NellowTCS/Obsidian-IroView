@@ -42,7 +42,7 @@ jobs:
                   test -f dist/manifest.json
 
             - name: Upload artifact (main.js + styles.css + manifest.json)
-              uses: actions/upload-artifact@v4
+              uses: actions/upload-artifact@v7
               with:
                   name: iroview-${{ github.run_id }}
                   path: |
